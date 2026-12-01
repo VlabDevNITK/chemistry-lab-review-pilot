@@ -11,6 +11,12 @@
       "title": "Determination of Hardness of Water Using EDTA Titration",
       "path": "./experiments/edta-hardness-of-water",
       "enabled": true
-    }
+    },
+    {
+  "id": "sample-experiment",
+  "title": "Sample Experiment – Developer Testing",
+  "path": "./experiments/sample-experiment",
+  "enabled": true
+}
   ]
 }
